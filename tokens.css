@@ -1,0 +1,14 @@
+:root {
+  --nw-ink: #14110F;
+  --nw-ink-deep: #0B0908;
+  --nw-abyss: #0F1513;
+  --nw-rule: #3A322A;
+  --nw-parchment: #EDE3CF;
+  --nw-parchment-soft: #C9BFA9;
+  --nw-muted: #A89C86;
+  --nw-gold: #C9A24A;
+  --nw-vermilion: #E0553A;
+  --nw-sea: #7FA896;
+  --nw-font-display: "Cormorant Garamond", Georgia, serif;
+  --nw-font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
