@@ -6,11 +6,12 @@ Logo files, colours and type for Numinosum Works and its imprints.
 
 ## The mark
 
-A mandala: a circle squared, with a dark centre that holds a single point of light.
+A mandala: a circle squared twice over, with a fine cross, a dotted ring and a dark centre that holds a single point of light. It is one drawing everywhere; only the line weight changes with size.
 
 | File | Use |
 |---|---|
 | `logo/mark.svg` | Full-colour mark on a transparent background, for dark surfaces |
+| `logo/mark-small.svg` | The same mark with heavier lines, for sizes under about 100 px |
 | `logo/mark-mono.svg` | Single-colour mark that follows the text colour (`currentColor`) |
 | `logo/avatar.svg`, `logo/avatar.png` | Square avatar on the ink background (GitHub, npm, social) |
 | `social/banner.png` | 1280×320 banner for READMEs |
