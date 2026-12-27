@@ -19,6 +19,24 @@ A mandala: a circle squared twice over, with a fine cross, a dotted ring and a d
 
 Keep clear space around the mark of at least a quarter of its width. Do not recolour, rotate or outline it.
 
+## The works
+
+Every work has its own mandala. It gets one when it becomes a real project, not while its name is only reserved.
+
+| | Work | What it shows |
+|---|---|---|
+| <img src="works/tinctura-disc.svg" width="96" alt=""> | Tinctura | A drop that spreads and colours what it touches |
+| <img src="works/nekyia-disc.svg" width="96" alt=""> | Nekyia | A walled square with four gates. One is open, and a red path leads to the pit |
+| <img src="works/rubedo-disc.svg" width="96" alt=""> | Rubedo | A red sun. Its centre is no longer dark, because the work is complete |
+
+| File | Use |
+|---|---|
+| `works/<name>.svg` | Transparent background, for dark surfaces |
+| `works/<name>-small.svg` | Heavier lines and less detail, for small sizes |
+| `works/<name>-disc.svg` | On an ink disc, for light or unknown backgrounds such as a README |
+
+A new one keeps the gold ring, the dotted ring, the brand colours and the round centre with one point of light. Only the shape in between changes. It must come from the meaning of the name, and be easy to tell apart from the others at 44 px.
+
 ## Colour
 
 | Name | Hex | Use |
