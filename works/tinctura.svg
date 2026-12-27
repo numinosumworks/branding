@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" role="img" aria-label="Tinctura mandala">
+<circle cx="200" cy="200" r="194" stroke="#C9A24A" stroke-width="2"/>
+<circle cx="200" cy="200" r="182" stroke="#6B5E4C" stroke-width="1" stroke-dasharray="2 7"/>
+<path d="M200 136 C194.68 99.24 181.06 75.23 178.08 55.65 C175.25 28.27 224.75 28.27 221.92 55.65 C218.94 75.23 205.32 99.24 200 136 Z" stroke="#E0553A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M245.25 154.75 C267.49 124.99 274.83 98.38 286.57 82.43 C303.93 61.07 338.93 96.07 317.57 113.43 C301.62 125.17 275.01 132.51 245.25 154.75 Z" stroke="#EDE3CF" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M264 200 C300.76 194.68 324.77 181.06 344.35 178.08 C371.73 175.25 371.73 224.75 344.35 221.92 C324.77 218.94 300.76 205.32 264 200 Z" stroke="#E0553A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M245.25 245.25 C275.01 267.49 301.62 274.83 317.57 286.57 C338.93 303.93 303.93 338.93 286.57 317.57 C274.83 301.62 267.49 275.01 245.25 245.25 Z" stroke="#EDE3CF" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M200 264 C205.32 300.76 218.94 324.77 221.92 344.35 C224.75 371.73 175.25 371.73 178.08 344.35 C181.06 324.77 194.68 300.76 200 264 Z" stroke="#E0553A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M154.75 245.25 C132.51 275.01 125.17 301.62 113.43 317.57 C96.07 338.93 61.07 303.93 82.43 286.57 C98.38 274.83 124.99 267.49 154.75 245.25 Z" stroke="#EDE3CF" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M136 200 C99.24 205.32 75.23 218.94 55.65 221.92 C28.27 224.75 28.27 175.25 55.65 178.08 C75.23 181.06 99.24 194.68 136 200 Z" stroke="#E0553A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M154.75 154.75 C124.99 132.51 98.38 125.17 82.43 113.43 C61.07 96.07 96.07 61.07 113.43 82.43 C125.17 98.38 132.51 124.99 154.75 154.75 Z" stroke="#EDE3CF" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M239.8 103.92 C246.73 80.51 249.39 58.47 252.06 50.82 C256.22 40.36 273.13 47.37 268.68 57.71 C265.16 65 251.45 82.47 239.8 103.92 Z" stroke="#C9A24A" stroke-width="1" stroke-linejoin="round"/>
+<path d="M296.08 160.2 C317.53 148.55 335 134.84 342.29 131.32 C352.63 126.87 359.64 143.78 349.18 147.94 C341.53 150.61 319.49 153.27 296.08 160.2 Z" stroke="#C9A24A" stroke-width="1" stroke-linejoin="round"/>
+<path d="M296.08 239.8 C319.49 246.73 341.53 249.39 349.18 252.06 C359.64 256.22 352.63 273.13 342.29 268.68 C335 265.16 317.53 251.45 296.08 239.8 Z" stroke="#C9A24A" stroke-width="1" stroke-linejoin="round"/>
+<path d="M239.8 296.08 C251.45 317.53 265.16 335 268.68 342.29 C273.13 352.63 256.22 359.64 252.06 349.18 C249.39 341.53 246.73 319.49 239.8 296.08 Z" stroke="#C9A24A" stroke-width="1" stroke-linejoin="round"/>
+<path d="M160.2 296.08 C153.27 319.49 150.61 341.53 147.94 349.18 C143.78 359.64 126.87 352.63 131.32 342.29 C134.84 335 148.55 317.53 160.2 296.08 Z" stroke="#C9A24A" stroke-width="1" stroke-linejoin="round"/>
+<path d="M103.92 239.8 C82.47 251.45 65 265.16 57.71 268.68 C47.37 273.13 40.36 256.22 50.82 252.06 C58.47 249.39 80.51 246.73 103.92 239.8 Z" stroke="#C9A24A" stroke-width="1" stroke-linejoin="round"/>
+<path d="M103.92 160.2 C80.51 153.27 58.47 150.61 50.82 147.94 C40.36 143.78 47.37 126.87 57.71 131.32 C65 134.84 82.47 148.55 103.92 160.2 Z" stroke="#C9A24A" stroke-width="1" stroke-linejoin="round"/>
+<path d="M160.2 103.92 C148.55 82.47 134.84 65 131.32 57.71 C126.87 47.37 143.78 40.36 147.94 50.82 C150.61 58.47 153.27 80.51 160.2 103.92 Z" stroke="#C9A24A" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="200" cy="200" r="110" stroke="#6B5E4C" stroke-width="1"/>
+<circle cx="200" cy="200" r="80" stroke="#C9A24A" stroke-width="1.5"/>
+<circle cx="200" cy="200" r="66" stroke="#6B5E4C" stroke-width="1"/>
+<circle cx="200" cy="200" r="52" fill="#0B0908" stroke="#C9A24A" stroke-width="3"/>
+<path d="M200 164 C200 164 224 196 224 212 A24 24 0 0 1 176 212 C176 196 200 164 200 164 Z" fill="#E0553A"/>
+<circle cx="200" cy="210" r="6" fill="#EDE3CF"/>
+<circle cx="200" cy="18" r="5" fill="#E0553A"/>
+<circle cx="328.69" cy="71.31" r="3.5" fill="#C9A24A"/>
+<circle cx="382" cy="200" r="5" fill="#E0553A"/>
+<circle cx="328.69" cy="328.69" r="3.5" fill="#C9A24A"/>
+<circle cx="200" cy="382" r="5" fill="#E0553A"/>
+<circle cx="71.31" cy="328.69" r="3.5" fill="#C9A24A"/>
+<circle cx="18" cy="200" r="5" fill="#E0553A"/>
+<circle cx="71.31" cy="71.31" r="3.5" fill="#C9A24A"/>
+</svg>
