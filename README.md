@@ -28,6 +28,9 @@ Every work has its own mandala. It gets one when it becomes a real project, not 
 | <img src="works/tinctura-disc.svg" width="96" alt=""> | Tinctura | A drop that spreads and colours what it touches |
 | <img src="works/nekyia-disc.svg" width="96" alt=""> | Nekyia | A walled square with four gates. One is open, and a red path leads to the pit |
 | <img src="works/rubedo-disc.svg" width="96" alt=""> | Rubedo | A red sun. Its centre is no longer dark, because the work is complete |
+| <img src="works/sigillum-disc.svg" width="96" alt=""> | Sigillum | A wax seal with a keyhole. It shows who something comes from, and only the right key opens it |
+| <img src="works/rosarium-disc.svg" width="96" alt=""> | Rosarium | A rose in three rows of five petals. What is under it stays secret |
+| <img src="works/vas-disc.svg" width="96" alt=""> | Vas | A sealed flask whose vessels branch out to every part |
 
 | File | Use |
 |---|---|
